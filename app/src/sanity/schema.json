@@ -953,6 +953,13 @@
           },
           "optional": true
         },
+        "loadMoreLabel": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "string"
+          },
+          "optional": true
+        },
         "listenLabel": {
           "type": "objectAttribute",
           "value": {

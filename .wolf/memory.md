@@ -76,3 +76,9 @@
 |------|--------|---------|---------|--------|
 | 11:38 | Diagnosed missing Vercel cron log: config + prod route OK (401 unauth GET); likely Hobby 1h log retention / cron not registered | app/vercel.json | user checking dashboard | ~3k |
 | 11:53 | Added console logs to podcast-sync (401 warn w/ UA, missing env, result summary) on branch claude/podcast-sync-logging | app/src/app/api/podcast-sync/route.ts | tsc+eslint pass | ~2k |
+
+## Session: 2026-11-30 09:25
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 09:27 | Podcast episodes: limit is now page size + ShowMore load-more button (fixes oldest episode hidden); new loadMoreLabel field + typegen | app/src/components/site/ShowMore.tsx, collections.tsx, collectionBlocks.ts | verified in browser 4→5 | ~6k |

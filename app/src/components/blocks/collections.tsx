@@ -4,6 +4,7 @@ import { Frame } from '@/components/site/Frame';
 import { Marquee, type MarqueeLogo } from '@/components/site/Marquee';
 import { Reveal } from '@/components/site/Reveal';
 import { rich } from '@/components/site/Rich';
+import { ShowMore } from '@/components/site/ShowMore';
 import { bgClass, Container, Section, SectionHead } from '@/components/site/Section';
 import { cn } from '@/lib/cn';
 import { toFormDefinition } from '@/lib/form-fields';
@@ -164,15 +165,18 @@ export async function PodcastTeaserBlock({ block }: { block: BlockOf<'podcastTea
 }
 
 export function PodcastEpisodesBlock({ block }: { block: BlockOf<'podcastEpisodes'> }) {
-  const episodes = (block.episodes ?? []).slice(0, block.limit ?? 4);
+  const episodes = block.episodes ?? [];
   if (!episodes.length) return null;
+  const step = block.limit ?? 4;
 
   return (
     <Section className={bgClass(block.background)}>
       <SectionHead eyebrow={rich(block.eyebrow)} title={rich(block.title)} />
-      <ol className='mt-14 divide-y divide-ink/10 border-y border-ink/10 md:mt-20'>
-        {episodes.map((episode, i) => (
-          <Reveal as='li' key={episode._id} delay={i * 90} className='flex items-center gap-6 py-7 md:py-8'>
+      <ShowMore
+        step={step}
+        label={block.loadMoreLabel || 'Meer afleveringen'}
+        items={episodes.map((episode, i) => (
+          <Reveal as='li' key={episode._id} delay={(i % step) * 90} className='flex items-center gap-6 py-7 md:py-8'>
             <span className='w-12 shrink-0 font-display text-2xl text-rose md:text-3xl'>
               {rich(episode.number)}
             </span>
@@ -191,7 +195,7 @@ export function PodcastEpisodesBlock({ block }: { block: BlockOf<'podcastEpisode
             )}
           </Reveal>
         ))}
-      </ol>
+      />
       <Note text={block.note} />
     </Section>
   );
