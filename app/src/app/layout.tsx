@@ -92,7 +92,7 @@ export default async function RootLayout({
   return (
     <html lang={site.language} data-scroll-behavior='smooth' className={fonts}>
       <head>
-        <meta name='apple-mobile-web-app-title' content='Hart en Huis' />
+        <meta name='apple-mobile-web-app-title' content='&Jonk' />
         <TrackingScriptsHead />
       </head>
       <body>
