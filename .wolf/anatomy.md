@@ -475,6 +475,7 @@
 - `Reveal.tsx` — Transition delay in ms. (~267 tok)
 - `Rich.tsx` — Editor text to JSX, so CMS copy can carry the few marks the design uses: (~409 tok)
 - `Section.tsx` — The `background` choice on a block, as section classes. (~499 tok)
+- `ShowMore.tsx` — Client list: first `step` items, then `step` more per click (podcast episodes load-more). (~200 tok)
 - `Stats.tsx` — Stats (~281 tok)
 - `ThreeLevels.tsx` — Individueel, team, organisatie — in that order. (~1216 tok)
   - fn `ThreeLevels` L26-128 (~964 tok)

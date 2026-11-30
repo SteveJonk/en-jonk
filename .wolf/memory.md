@@ -82,3 +82,9 @@
 | Time | Action | File(s) | Outcome | ~Tokens |
 |------|--------|---------|---------|--------|
 | 07:55 | Added Resend as mail provider (Studio radio + env keys), sendViaMailjet→sendMail | submit-form/route.ts, formGeneralSettingsType.ts, queries.ts, .env.example, README.md | typecheck+lint+studio tsc pass; no live send | ~6k |
+
+## Session: 2026-11-30 09:25
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 09:27 | Podcast episodes: limit is now page size + ShowMore load-more button (fixes oldest episode hidden); new loadMoreLabel field + typegen | app/src/components/site/ShowMore.tsx, collections.tsx, collectionBlocks.ts | verified in browser 4→5 | ~6k |

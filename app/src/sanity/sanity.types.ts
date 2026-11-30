@@ -175,6 +175,7 @@ export type PodcastEpisodes = {
   eyebrow?: string;
   title: string;
   limit?: number;
+  loadMoreLabel?: string;
   listenLabel?: string;
   note?: string;
   background?: "default" | "paper" | "dark";
@@ -1655,6 +1656,7 @@ export type PAGE_QUERY_RESULT = {
         eyebrow?: string;
         title: string;
         limit?: number;
+        loadMoreLabel?: string;
         listenLabel?: string;
         note?: string;
         background?: "dark" | "default" | "paper";
